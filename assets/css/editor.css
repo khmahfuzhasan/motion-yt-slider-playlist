@@ -1,0 +1,79 @@
+.motion-yt-editor-playlist-selector,
+.motion-yt-editor-update-data {
+  margin: 8px 0 4px;
+}
+
+.motion-yt-editor-playlist-selector .button,
+.motion-yt-editor-update-data .button {
+  justify-content: center;
+  padding: 5px 10px;
+  border: 1px solid #494949;
+  border-radius: 6px;
+  background: #333131;
+  cursor: pointer;
+}
+
+.motion-yt-editor-playlist-selector .button:hover,
+.motion-yt-editor-update-data .button:hover {
+  border-color: #303030;
+  background: #1d1d1d;
+}
+
+.motion-yt-playlist-picker-status,
+.motion-yt-update-data-status {
+  margin-top: 8px;
+  color: #6d7882;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.motion-yt-update-data-status.is-success {
+  color: #2e9757;
+}
+
+.motion-yt-playlist-picker-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.motion-yt-playlist-picker-item {
+  display: grid;
+  grid-template-columns: 18px 1fr;
+  gap: 8px;
+  align-items: start;
+  padding: 9px 10px;
+  border: 1px solid #363636;
+  border-radius: 4px;
+  background: #000;
+}
+
+.motion-yt-playlist-picker-item input {
+  margin-top: 2px;
+}
+
+.motion-yt-playlist-picker-text {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.motion-yt-playlist-picker-text strong {
+  color: #fbfdff;
+  font-size: 12px;
+  line-height: 1.35;
+  word-break: break-word;
+}
+
+.motion-yt-playlist-picker-text small {
+  color: #b2b5b8;
+  font-size: 11px;
+  line-height: 1.3;
+}
+
+.motion-yt-playlist-picker-empty {
+  margin: 10px 0 0;
+  color: #6d7882;
+}
